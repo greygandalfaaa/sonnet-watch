@@ -7,3 +7,7 @@ agent.log
 __pycache__/
 chain-seed.txt
 chain-account.txt
+chain-key.json
+chain-key.pass
+faucet.jsonl
+flop-receipts.jsonl
